@@ -5,18 +5,9 @@ const Navigation = ({ onLabSelect, currentLab }) => {
   return (
     <nav className="navigation">
       <ul className="nav-links">
-        <li 
-          className={currentLab === 1 ? 'active' : ''}
-          onClick={() => onLabSelect(1)}
-        >
-          Лаб 2
-        </li>
-        <li 
-          className={currentLab === 2 ? 'active' : ''}
-          onClick={() => onLabSelect(2)}
-        >
-          Лаб 3
-        </li>
+        <li onClick={() => onLabSelect(2)}>Лаб 2</li>
+        <li onClick={() => onLabSelect(3)}>Лаб 3</li>
+        <li onClick={() => onLabSelect(4)}>Лаб 4</li>
       </ul>
     </nav>
   )

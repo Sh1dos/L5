@@ -3,9 +3,10 @@ import './menu.css';
 
 const Menu = ({ onLabSelect, currentLab }) => {
   const labs = [
-    { id: 1, title: 'Lab 1: Hello World & Components' },
-    { id: 2, title: 'Lab 2: Page Layout' },
-  ];
+  { id: 2, title: 'Lab 2: Hello World & Components' },
+  { id: 3, title: 'Lab 3: Page Layout' },
+  { id: 4, title: 'Lab 4: React Hooks & State Management' },
+];
 
   return (
     <nav className="menu">
